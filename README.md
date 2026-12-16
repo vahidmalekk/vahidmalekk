@@ -7,7 +7,7 @@ vahidmalekk@sec:~$ whoami
 ```yaml
 handle:   vahidmalekk
 role:     Security Engineer — RED x Blue
-scope:    Threat Hunting · Detection Engineering · Red-Team . IR . Forensics . Attack Simulation . Security Infrastructure engineering
+scope:    Threat Hunting · Detection Engineering · Red-Team . IR . Forensics . Security Infrastructure engineering
 motto:    "know the attack to build the defense"
 ```
 
