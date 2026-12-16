@@ -6,7 +6,7 @@ vahidmalekk@sec:~$ whoami
 
 ```yaml
 handle:   vahidmalekk
-role:     Security Engineer — Detection x Offense
+role:     Security Engineer — RED x Blue
 scope:    Threat Hunting · Detection Engineering · EASM · Red-Team 
 motto:    "know the attack to build the defense"
 status:   building in the open
